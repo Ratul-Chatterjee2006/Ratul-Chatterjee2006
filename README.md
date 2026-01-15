@@ -1,4 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ratul Chatterjee 👋
+
+🎓 Computer Science student at Ramakrishna Mission Vivekananda Centenary College  
+💻 Learning Java,C++,DBMS,OS, DSA, Git & GitHub  
+🚀 Building small projects to improve my skills  
+
+## 🛠️ Skills
+- Java
+- C++
+- C
+- Git & GitHub
+- Basics of DSA
+- Basics of DBMS
+- Operating System
+
+## 📈 Goals
+- Improve problem-solving
+- Build real-world projects
+- Contribute to open source
+
+## 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/your-profile
 
 <!--
 **Ratul-Chatterjee2006/Ratul-Chatterjee2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
