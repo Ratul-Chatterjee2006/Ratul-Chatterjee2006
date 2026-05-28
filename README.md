@@ -5,7 +5,7 @@
 🚀 Building small projects to improve my skills  
 
 ## 🛠️ Skills
--Python
+- Python
 - Java
 - C++
 - C
