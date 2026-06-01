@@ -20,7 +20,7 @@
 - Contribute to open source
 
 ## 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/ratul-chatterjee-7bb744347?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn: https://www.linkedin.com/in/ratul-chatterjee2006/
 
 <!--
 **Ratul-Chatterjee2006/Ratul-Chatterjee2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
