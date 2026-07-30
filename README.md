@@ -10,9 +10,10 @@
 - C++
 - C
 - Git & GitHub
-- Basics of DSA
-- Basics of DBMS
+- DSA
+- DBMS
 - Operating System
+- Android App Development
 
 ## 📈 Goals
 - Improve problem-solving
