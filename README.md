@@ -69,12 +69,11 @@ A Java-based Tic Tac Toe game with:
 
 ## 📈 Currently Learning
 
-- 🔹 Data Structures & Algorithms
-- 🔹 Problem Solving
-- 🔹 Android Development
-- 🔹 Git & GitHub
-- 🔹 Building real-world projects
-- 🔹 Exploring AI/ML and modern software development
+- 🔹 Advanced Android Development
+- 🔹 REST APIs & Backend Integration
+- 🔹 AI/ML
+- 🔹 Advanced Problem Solving
+- 🔹 Open Source Contribution
 
 ---
 
